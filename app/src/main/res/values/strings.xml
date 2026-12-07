@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">ProjectLinkUMS</string>
+    <string name="tagline">Universiti Malaysia Sabah • Student Team Discovery &amp; Collaboration</string>
+    <string name="synthetic_banner">SYNTHETIC DEMO DATA — FICTIONAL UMS STUDENT PROFILES</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_matches">Match Hub</string>
+    <string name="nav_requests">Requests</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_more">More</string>
+</resources>
